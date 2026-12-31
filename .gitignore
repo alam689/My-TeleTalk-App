@@ -1,0 +1,8 @@
+# Reference screenshots: contain personal data and third-party brand material
+/Doc1.docx
+/*.webp
+/*.jpg
+/*.bmp
+
+# Word lock files
+~$*
