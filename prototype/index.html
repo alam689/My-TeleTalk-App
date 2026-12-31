@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>MyTeletalk app prototype</title>
+<meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="strip"><span>Prototype with sample data</span><button id="openPanel" type="button" aria-expanded="false" aria-controls="panel">Demo controls</button></div>
+<main>
+  <aside id="panel" aria-label="Demo controls"></aside>
+  <div id="phone"><div id="app"></div><div id="sheet"></div><div id="toast" role="status" aria-live="polite"></div></div>
+</main>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,777 @@
+{
+  "app": {
+    "name": "MyTeletalk",
+    "dept": "Your Teletalk number, in one app"
+  },
+  "lang": {
+    "label": "Language",
+    "switchTo": "বাংলা"
+  },
+  "theme": {
+    "toLight": "Light theme",
+    "toDark": "Dark theme"
+  },
+  "data": {
+    "retry": "Try again"
+  },
+  "nav": {
+    "home": "Home",
+    "offers": "Offers",
+    "services": "Services",
+    "account": "Account"
+  },
+  "common": {
+    "offline": "No internet connection. You see the last saved figures, and buying is paused.",
+    "close": "Close",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "continue": "Continue",
+    "done": "Done",
+    "save": "Save",
+    "teletalkNumber": "Teletalk number",
+    "sampleTerms": "Fees, limits and rates are samples until Teletalk sets them."
+  },
+  "demo": {
+    "title": "Demo: tap to fill in",
+    "numbers": "Demo numbers",
+    "moved": "Moved to Teletalk",
+    "other": "Another operator",
+    "outcome": "Demo: what happens to this payment",
+    "ok": "Everything works",
+    "declined": "Payment declined",
+    "unknown": "Result unknown",
+    "undelivered": "Not delivered, refunded",
+    "priceChanged": "Price changes",
+    "offline": "Demo: no internet connection"
+  },
+  "type": {
+    "prepaid": "Prepaid",
+    "postpaid": "Postpaid",
+    "corporate": "Corporate"
+  },
+  "login": {
+    "title": "Sign in",
+    "codeTitle": "Enter the code",
+    "number": "Your Teletalk number",
+    "numberHelp": "We send a code to this number.",
+    "sendCode": "Send code",
+    "signIn": "Sign in",
+    "changeNumber": "Change number",
+    "guest": "Use as a guest",
+    "help": "Need help? Call 121",
+    "accept": "By continuing you accept these.",
+    "terms": "Terms",
+    "privacy": "Privacy policy",
+    "legalPending": "Teletalk will supply this text.",
+    "unused": "You were signed out because the app was not used for 30 days."
+  },
+  "otp": {
+    "sentTo": "We sent a code by SMS to",
+    "label": "6-digit code",
+    "help": "The code works for 3 minutes. Never share it.",
+    "resend": "Send the code again",
+    "resendIn": "Send again in {{seconds}} seconds"
+  },
+  "pin": {
+    "title": "Enter your PIN",
+    "label": "4-digit PIN",
+    "forgot": "Forgot PIN",
+    "change": "Change PIN",
+    "new": "New 4-digit PIN",
+    "newHelp": "Choose one you do not use for a bank or wallet.",
+    "saved": "Your new PIN is saved. The old one no longer works.",
+    "intro": "Your PIN approves balance transfers and opens call details."
+  },
+  "error": {
+    "unknown": "Something went wrong on our side. Please try again.",
+    "signInNeeded": "Please sign in again.",
+    "numberInvalid": "Enter an 11-digit mobile number that starts with 01.",
+    "notTeletalk": "Teletalk does not serve this number. Check it and try again.",
+    "otpExpired": "This code has ended. Send a new one.",
+    "otpWrong": "Wrong code. Tries left: {{left, qty}}.",
+    "otpBlocked": "Too many wrong codes. This device cannot try this number for 30 minutes. Your other devices still work.",
+    "pinWrong": "Wrong PIN. Tries left: {{left, qty}}.",
+    "pinBlocked": "Your PIN is blocked after 5 wrong tries. Reset it with a new code.",
+    "pinFormat": "Use exactly 4 digits.",
+    "offerGone": "This pack is no longer available for your number.",
+    "targetNotEligible": "This number cannot use this pack. Choose another pack.",
+    "planEmpty": "Choose some data, minutes or SMS.",
+    "planNotAllowed": "This combination is not available. Choose more days or less data.",
+    "notAllowed": "Your type of connection cannot use this service.",
+    "ownNumber": "Choose a number other than your own.",
+    "transferAmount": "Enter an amount from ৳ 10 to ৳ 100.",
+    "balanceLow": "Your balance is too low. Nothing was taken.",
+    "loanOpen": "Repay your emergency balance before taking another.",
+    "rechargeAmount": "Enter an amount from ৳ 20 to ৳ 5,000.",
+    "billAmount": "Enter a whole amount of ৳ 10 or more.",
+    "contactInvalid": "Enter your 11-digit contact number.",
+    "orderNotFound": "No payment matches. Check the transaction ID and number.",
+    "dateRange": "Enter a start date that is before the end date.",
+    "dateTooOld": "History goes back 180 days. Choose a later start date.",
+    "placeNeeded": "Tell us where it happens.",
+    "emailInvalid": "Check the email address.",
+    "pointsLow": "You do not have enough points.",
+    "pointsAmount": "Enter 10 points or more.",
+    "methodSaved": "You have already saved this one.",
+    "methodNeeded": "Choose a saved payment method first.",
+    "maxLow": "The limit must be at least the amount to pay.",
+    "linkKnown": "This number is already in your list.",
+    "fnfKnown": "This number is already in your FnF list.",
+    "fnfFull": "Your FnF list is full. Remove a number to add another.",
+    "couponGone": "This coupon cannot be used for this pack.",
+    "offline": "You are offline. Nothing was changed. Try again when you have a connection."
+  },
+  "group": {
+    "offers": "Offers and packs",
+    "money": "Balance and payments",
+    "help": "Help and support"
+  },
+  "item": {
+    "internet": "Internet",
+    "minutes": "Minutes",
+    "bundles": "Bundles",
+    "teleplan": "Teleplan",
+    "myOffer": "My offer",
+    "cashback": "Cashback",
+    "rateCutter": "Rate cutter",
+    "special": "Special packages",
+    "recharge": "Recharge",
+    "payBill": "Pay bill",
+    "balance": "Balance and packs",
+    "transfer": "Balance transfer",
+    "loan": "Emergency balance",
+    "usage": "Usage history",
+    "purchases": "Recharges and purchases",
+    "bills": "Itemized bills",
+    "track": "Check a payment",
+    "stores": "Find a store",
+    "complaint": "Network complaint",
+    "faq": "Help and FAQ",
+    "feedback": "Feedback",
+    "emergencyNumbers": "Emergency numbers",
+    "search": "Search",
+    "whatsNew": "What’s new"
+  },
+  "title": {
+    "checkout": "Offer details",
+    "gateway": "Payment",
+    "result": "Order status",
+    "shortcuts": "Edit shortcuts",
+    "notices": "Notifications",
+    "linked": "Linked accounts",
+    "rewards": "Rewards"
+  },
+  "home": {
+    "guest": "Welcome",
+    "guestNote": "You are browsing as a guest",
+    "notices": "Notifications, {{n}} new",
+    "signInTitle": "See your balance and packs",
+    "signInBody": "Sign in with a code sent to your Teletalk number.",
+    "shortcuts": "Shortcuts",
+    "edit": "Edit",
+    "addShortcuts": "Add shortcuts",
+    "whatsNew": "Recent changes and announcements",
+    "recommended": "Recommended for you",
+    "quick": "Quick packs",
+    "otpNotice": "Teletalk never asks for your code or PIN. Do not share them with anyone.",
+    "seePack": "See this pack",
+    "notNow": "Not now"
+  },
+  "category": {
+    "best": "Best deals",
+    "internet": "Internet",
+    "minutes": "Minutes",
+    "bundles": "Bundles",
+    "myOffer": "My offer",
+    "cashback": "Cashback",
+    "rateCutter": "Rate cutter",
+    "special": "Special packages"
+  },
+  "badge": {
+    "popular": "Popular",
+    "value": "Best value",
+    "limited": "Limited time"
+  },
+  "promo": {
+    "cta": "See details",
+    "planTitle": "Build your own pack",
+    "planBody": "Choose data, minutes, SMS and days.",
+    "storeTitle": "Find a store near you",
+    "storeBody": "Customer care and service points."
+  },
+  "pack": {
+    "gb": "{{n}} GB",
+    "min": "{{n}} minutes",
+    "sms": "{{n}} SMS",
+    "rate": "Calls at {{price}} a minute",
+    "day": "{{n}} day",
+    "days": "{{n}} days"
+  },
+  "unit": {
+    "data": "{{n}} GB",
+    "voice": "{{n}} min",
+    "sms": "{{n}} SMS",
+    "mb": "{{n}} MB"
+  },
+  "kind": {
+    "data": "Internet",
+    "voice": "Minutes",
+    "sms": "SMS"
+  },
+  "offers": {
+    "search": "Search packs",
+    "searchHint": "Such as 30 days",
+    "anyLength": "Any length",
+    "under": "Under {{a}}",
+    "between": "{{a}} to {{b}}",
+    "over": "Over {{a}}",
+    "low": "Lowest price first",
+    "high": "Highest price first",
+    "none": "No packs here right now",
+    "noneBody": "Try another category, or clear the filters.",
+    "showBest": "See best deals",
+    "company": "Your company chooses which packs you can buy.",
+    "endsIn": "Ends in {{time}}",
+    "cashback": "{{amount}} cashback"
+  },
+  "plan": {
+    "popular": "Popular",
+    "saving": "Most saving",
+    "last": "Last bought",
+    "days": "How long",
+    "none": "None",
+    "limit": "For {{days}} you can choose up to {{n}} GB. Choose more days for more data.",
+    "choose": "Choose data, minutes or SMS",
+    "pricing": "Getting the price…",
+    "all": "All options"
+  },
+  "checkout": {
+    "cashback": "{{amount}} cashback for digital payment, expected by {{date}}",
+    "carryOver": "Unused data carries over if you buy the same pack again before it ends.",
+    "for": "For number",
+    "changeNumber": "Buy for another number",
+    "numberTitle": "Buy for which number?",
+    "numberHelp": "We check that this number can use the pack.",
+    "useNumber": "Use this number",
+    "renew": "Renew automatically",
+    "renewOff": "Off. You buy again when you want to.",
+    "renewOn": "{{amount}} on {{date}}. We remind you 24 hours before.",
+    "method": "How to pay",
+    "invoice": "Invoice",
+    "beforeTax": "Price before tax",
+    "tax": "Tax (sample rate)",
+    "total": "Total",
+    "pay": "Pay now",
+    "signIn": "Sign in to buy",
+    "priceTitle": "The price has changed",
+    "priceBody": "Nothing has been charged. Do you want to pay the new price?",
+    "oldPrice": "Old price",
+    "newPrice": "New price",
+    "payNew": "Pay the new price"
+  },
+  "method": {
+    "balance": "Mobile balance",
+    "digital": "Digital payment",
+    "mixed": "Balance and digital",
+    "balanceHas": "{{amount}} available",
+    "balanceLow": "Not enough. You have {{amount}}",
+    "digitalNote": "bKash, Nagad, card or internet banking",
+    "mixedNote": "{{a}} from balance, {{b}} digitally"
+  },
+  "gateway": {
+    "choose": "Choose how to pay",
+    "bkash": "bKash",
+    "nagad": "Nagad",
+    "card": "Debit or credit card",
+    "bank": "Internet banking",
+    "sample": "Sample gateway page. Only the demo details work. Never enter a real PIN, password or card.",
+    "bkashNote": "Wallet number, code and PIN",
+    "nagadNote": "Wallet number, code and PIN",
+    "cardNote": "Card details and a bank code",
+    "bankNote": "Bank sign-in and a code",
+    "step": "Step {{n}} of {{of}}",
+    "reference": "Payment for order",
+    "codeSent": "A code was sent to {{phone}}.",
+    "registered": "the phone registered with your bank",
+    "wrong": "These details are not right. Tries left: {{left}}.",
+    "pay": "Pay {{amount}}",
+    "other": "Pay another way",
+    "fill": "Fill in demo details",
+    "fillDeclined": "Card that is declined",
+    "field": {
+      "wallet": "Wallet number",
+      "code": "Verification code",
+      "pin": "Wallet PIN",
+      "card": "Card number",
+      "holder": "Name on card",
+      "expiry": "Expiry date (month/year)",
+      "cvv": "Security code (CVV)",
+      "user": "Bank user ID",
+      "password": "Password"
+    },
+    "cancel": "Cancel payment"
+  },
+  "result": {
+    "via": "Paid with",
+    "created": "Order created",
+    "createdBody": "No money has been taken yet.",
+    "pending": "Waiting for payment",
+    "pendingBody": "No money has been taken. An unpaid order ends after 15 minutes.",
+    "delivering": "Your order is processing",
+    "deliveringBody": "Payment received, but this is not finished yet. We will notify you.",
+    "unconfirmed": "Teletalk has not confirmed this yet. We will not refund or charge again until the result is known.",
+    "complete": "All done",
+    "completeBody": "It is ready to use.",
+    "failed": "Payment did not go through",
+    "failedBody": "No money was taken. You can try again.",
+    "refunding": "We are refunding you",
+    "refundingBody": "This was not delivered. Your money is going back to the way you paid.",
+    "refunded": "Refunded",
+    "refundedBody": "Your money is back where you paid from.",
+    "loan": "{{amount}} of it repaid your emergency balance.",
+    "number": "Number",
+    "method": "Paid by",
+    "parts": "Balance and digital parts",
+    "time": "Time",
+    "id": "Transaction ID",
+    "state": "Status",
+    "check": "Check status",
+    "keepId": "Keep the transaction ID. You can check this payment later from Services.",
+    "retry": "Try again",
+    "save": "Save as favourite",
+    "saved": "Saved as favourite",
+    "share": "Share",
+    "home": "Go to Home"
+  },
+  "order": {
+    "recharge": "Recharge",
+    "bill": "Bill payment"
+  },
+  "state": {
+    "created": "Created",
+    "pending": "Payment pending",
+    "delivering": "Processing",
+    "complete": "Complete",
+    "failed": "Payment failed",
+    "refunding": "Being refunded",
+    "refunded": "Refunded"
+  },
+  "track": {
+    "intro": "Enter the transaction ID and the contact number you gave when paying.",
+    "open": "Show the payment"
+  },
+  "recharge": {
+    "number": "Number to recharge",
+    "contact": "Your contact number",
+    "contactHelp": "Any operator. We use it for news about this payment.",
+    "amount": "Amount in taka",
+    "range": "From {{min}} to {{max}}",
+    "match": "A recharge of exactly {{amount}} turns on this pack: {{pack}}. It is not added to the balance.",
+    "next": "Continue to payment"
+  },
+  "bill": {
+    "due": "Amount due",
+    "dueTitle": "{{amount}} due",
+    "dueBy": "Pay by {{date}}",
+    "nothing": "Nothing to pay. You can still pay in advance.",
+    "full": "Full amount",
+    "half": "Half",
+    "amount": "Amount to pay",
+    "advance": "Anything above the due amount is kept as an advance.",
+    "local": "Local",
+    "roaming": "Roaming",
+    "other": "SMS and other",
+    "note": "We ask for your PIN before opening a bill. A new bill appears about 3 days after the month ends (sample).",
+    "postpaidOnly": "Itemized bills are for postpaid numbers",
+    "useHistory": "On prepaid you can see calls, data and SMS in usage history."
+  },
+  "transfer": {
+    "to": "Send to",
+    "amount": "Amount in taka",
+    "fee": "Fee",
+    "limit": "Limit for each transfer",
+    "send": "Send with PIN",
+    "done": "The balance was sent."
+  },
+  "loan": {
+    "get": "You get",
+    "repay": "You pay back",
+    "rule": "We take {{amount}} from your next recharge and add the rest to your balance.",
+    "take": "Take {{amount}} now",
+    "taken": "Added to your balance. {{amount}} will come from your next recharge.",
+    "open": "You owe {{amount}} of emergency balance. Your next recharge repays it."
+  },
+  "balance": {
+    "main": "Main balance",
+    "available": "Available to use",
+    "tab": "Main",
+    "updated": "Updated {{time}}",
+    "refresh": "Refresh balance",
+    "used": "Used",
+    "limit": "Credit limit",
+    "until": "Valid until",
+    "package": "Your package",
+    "name": "Name",
+    "callRate": "Calls without a pack",
+    "dataRate": "Data without a pack",
+    "perMinute": "{{amount}} a minute",
+    "perMb": "{{amount}} per MB",
+    "change": "Change package",
+    "company": "Your company manages this package.",
+    "left": "Total left",
+    "leftOf": "{{a}} left of {{b}}",
+    "packUntil": "Valid until {{date}}",
+    "noPacks": "No active packs",
+    "buy": "Buy more",
+    "current": "Your package now",
+    "choose": "Choose this",
+    "confirm": "Change to {{name}}?",
+    "confirmBody": "Calls will cost {{amount}} a minute. Your balance and packs stay the same."
+  },
+  "usage": {
+    "calls": "Calls",
+    "data": "Internet",
+    "sms": "SMS",
+    "subs": "Subscriptions",
+    "last": "Last {{n}} days",
+    "custom": "Choose dates",
+    "from": "From",
+    "to": "To",
+    "format": "Year-month-day",
+    "show": "Show",
+    "none": "Nothing in this period",
+    "noSubs": "You have no paid subscriptions",
+    "mobileData": "Mobile data",
+    "updated": "Updated {{time}}. New use can take up to 2 hours to appear (sample)."
+  },
+  "purchases": {
+    "none": "Nothing here yet",
+    "noneBody": "Your recharges and packs will be listed here.",
+    "total": "Completed total"
+  },
+  "services": {
+    "search": "Search services",
+    "searchHint": "Such as recharge",
+    "none": "No service matches. Try another word."
+  },
+  "search": {
+    "label": "Search packs and services",
+    "hint": "Such as 30 days or store",
+    "none": "Nothing found",
+    "noneBody": "Try another word.",
+    "count": "{{n}} found"
+  },
+  "account": {
+    "guestTitle": "Sign in to see your account",
+    "signOut": "Sign out",
+    "Profile": "Profile",
+    "Interests": "Interests",
+    "Security": "PIN and security",
+    "Privacy": "Consent and my data",
+    "DeleteAccount": "Delete app account",
+    "title": "My account",
+    "member": "{{tier}} member",
+    "rewards": "View rewards",
+    "since": "With Teletalk since",
+    "tier": "Tier",
+    "upgrade": "Upgrade",
+    "points": "Points",
+    "details": "Details",
+    "linkedCount": "{{n}} linked",
+    "linked": "Accounts",
+    "switch": "Switch",
+    "Details": "Account details",
+    "Billing": "Bill and payments",
+    "Methods": "Saved payment methods",
+    "AutoPay": "Auto Pay",
+    "Favourites": "Favourites",
+    "Bills": "Itemized bill",
+    "Linked": "Manage linked accounts ({{n}})",
+    "Fnf": "FnF",
+    "Refer": "Refer and earn",
+    "Usage": "Usage history",
+    "Subscriptions": "Manage subscriptions",
+    "Digital": "Digital subscriptions",
+    "Coupons": "My coupons",
+    "Settings": "App settings",
+    "WhatsNew": "What’s new in MyTeletalk",
+    "Devices": "Signed-in devices"
+  },
+  "profile": {
+    "name": "Display name",
+    "nameHelp": "Shown only in the app. It does not change your SIM registration.",
+    "gender": "Gender",
+    "location": "Location",
+    "email": "Email",
+    "birth": "Date of birth",
+    "birthHelp": "From your SIM registration. It cannot be changed here."
+  },
+  "gender": {
+    "none": "Prefer not to say",
+    "female": "Female",
+    "male": "Male",
+    "other": "Other"
+  },
+  "interests": {
+    "title": "Interests"
+  },
+  "interest": {
+    "cricket": "Cricket",
+    "music": "Music",
+    "news": "News",
+    "study": "Study",
+    "games": "Games",
+    "travel": "Travel"
+  },
+  "consent": {
+    "title": "What you agreed to",
+    "marketing": "Offers and marketing messages",
+    "personal": "Personalized suggestions",
+    "location": "Location, for stores",
+    "given": "Agreed on {{date}}",
+    "off": "Not agreed",
+    "always": "You always get payment and security messages, even with marketing off.",
+    "data": "Your data in this app",
+    "view": "View my data",
+    "correct": "Correct my data",
+    "none": "Not given"
+  },
+  "delete": {
+    "gone": "What is deleted",
+    "goneBody": "Your app profile, interests, favourites, complaints list and consents.",
+    "kept": "What Teletalk keeps",
+    "keptBody": "Records the law requires, such as SIM registration, bills and payments.",
+    "sim": "Your SIM, balance and packs keep working.",
+    "button": "Delete my app account",
+    "keep": "Keep my account",
+    "sure": "Delete your app account?",
+    "sureBody": "This cannot be undone."
+  },
+  "favourites": {
+    "none": "No favourites yet",
+    "noneBody": "After you buy a pack, save it as a favourite to buy it again quickly."
+  },
+  "shortcuts": {
+    "shown": "On your Home screen ({{n}})",
+    "more": "Add more",
+    "up": "Move {{name}} up",
+    "remove": "Remove {{name}}"
+  },
+  "notice": {
+    "all": "All",
+    "transaction": "Transactions",
+    "alert": "Alerts",
+    "offer": "Offers",
+    "none": "No notifications here",
+    "new": "New",
+    "read": "Mark all as read"
+  },
+  "news": {
+    "0": {
+      "title": "Build your own pack",
+      "body": "Teleplan lets you choose data, minutes, SMS and days."
+    },
+    "1": {
+      "title": "Pay with balance and digital together",
+      "body": "Short on balance? Pay the rest digitally."
+    },
+    "2": {
+      "title": "Track network complaints",
+      "body": "Follow your complaint with its ticket number."
+    }
+  },
+  "stores": {
+    "search": "Search by area",
+    "hint": "Such as Mirpur",
+    "all": "All",
+    "care": "Customer care",
+    "point": "Service point",
+    "near": "Show nearest first",
+    "nearOn": "Nearest first",
+    "none": "No store found. Try a nearby area.",
+    "km": "{{n}} km",
+    "sample": "Locations and distances are samples.",
+    "askTitle": "Use your location?",
+    "askBody": "Only to sort stores by distance. You can turn this off in Account.",
+    "allow": "Allow"
+  },
+  "complaint": {
+    "what": "What is the problem?",
+    "where": "Where does it happen?",
+    "whereHint": "Area and district",
+    "more": "Details (optional)",
+    "send": "Send complaint",
+    "yours": "Your complaints",
+    "sent": "We received your complaint.",
+    "id": "Ticket number",
+    "received": "Received",
+    "checking": "Being checked by the network team",
+    "solved": "Solved"
+  },
+  "problem": {
+    "noSignal": "No signal",
+    "slowData": "Slow internet",
+    "callDrop": "Calls drop",
+    "poorSound": "Poor sound"
+  },
+  "faq": {
+    "0": {
+      "q": "How do I buy a pack?",
+      "a": "Open Offers, choose a pack, check the total and tap Pay now. You can pay from your balance, digitally or with both."
+    },
+    "1": {
+      "q": "I paid but did not get my pack. What happens?",
+      "a": "We keep trying for up to 15 minutes. If the pack is confirmed as not delivered, your money goes back to the way you paid."
+    },
+    "2": {
+      "q": "Can I keep unused data?",
+      "a": "Yes, if you buy or renew the same pack before it ends."
+    },
+    "3": {
+      "q": "How do I reset my PIN?",
+      "a": "Open Account, then PIN and security, and choose Forgot PIN. We send a code to your number."
+    },
+    "call": "Call the 121 helpline"
+  },
+  "feedback": {
+    "title": "How is the app for you?",
+    "scale": "1 is poor, 5 is excellent",
+    "more": "Tell us more (optional)",
+    "send": "Send feedback",
+    "thanks": "Thank you for your feedback"
+  },
+  "emergency": {
+    "109": "Violence against women and children",
+    "333": "Government information and services",
+    "999": "Police, fire and ambulance",
+    "1098": "Child helpline",
+    "call": "Call"
+  },
+  "tier": {
+    "bronze": "Bronze",
+    "silver": "Silver",
+    "gold": "Gold",
+    "platinum": "Platinum",
+    "bronzeBenefit": "Earn points on every recharge and pack.",
+    "silverBenefit": "Points on every purchase and a birthday pack.",
+    "goldBenefit": "Points on every purchase, a birthday pack and priority support.",
+    "platinumBenefit": "All benefits, with a personal support line."
+  },
+  "rewards": {
+    "have": "Your points",
+    "expiring": "{{n}} points end on {{date}}",
+    "next": "{{n}} more points to reach {{tier}}",
+    "top": "You are at the highest tier.",
+    "sample": "Tiers, points and benefits are samples until Teletalk confirms a programme.",
+    "gift": "Gift points",
+    "free": "Free packs with points",
+    "history": "Points history",
+    "points": "{{n}} points",
+    "cost": "You use",
+    "take": "Get this pack",
+    "taken": "The pack is active.",
+    "gifted": "The points were sent.",
+    "howMany": "How many points"
+  },
+  "billing": {
+    "payments": "Recharges and bill payments",
+    "none": "No payments yet",
+    "company": "Your company pays this bill."
+  },
+  "methods": {
+    "none": "No saved payment methods",
+    "noneBody": "Save one to pay faster and to use Auto Pay.",
+    "add": "Add a payment method",
+    "remove": "Remove",
+    "removeTitle": "Remove this payment method?",
+    "removeBody": "It can no longer be used for any payment.",
+    "removeAuto": "Auto Pay uses it, so Auto Pay will also stop.",
+    "safe": "The app keeps only a masked name. Card numbers and PINs stay with the payment gateway.",
+    "gateway": "The real app opens the gateway here to confirm it. This demo saves a sample.",
+    "agree": "I agree to save this for future payments",
+    "paySaved": "Pay with a saved method"
+  },
+  "auto": {
+    "on": "Auto Pay is on. No charge will be more than {{max}}.",
+    "off": "Auto Pay is off.",
+    "when": "When to pay",
+    "low": "When the balance is low",
+    "lowNote": "Below ৳ 20 (sample)",
+    "date": "On a day of the month",
+    "dateNote": "The same day every month",
+    "bill": "When the bill is due",
+    "billNote": "Pays the full amount due",
+    "day": "Day of the month",
+    "max": "Most to take at one time",
+    "maxHelp": "If a payment would be more, nothing is taken and we tell you.",
+    "from": "Pay from",
+    "remind": "We remind you 24 hours before a dated payment.",
+    "start": "Turn on with PIN",
+    "stop": "Turn off Auto Pay"
+  },
+  "linked": {
+    "now": "You are using",
+    "rule": "A number is linked only after its holder approves. Either side can unlink at any time.",
+    "none": "No linked accounts",
+    "linked": "Linked",
+    "waiting": "Waiting for the holder to approve",
+    "asked": "Wants to link to your account. They will see your balance and can buy packs.",
+    "switch": "Switch to this number",
+    "remove": "Unlink",
+    "removeBody": "You and {{number}} can no longer open each other’s account.",
+    "approve": "Approve",
+    "refuse": "Refuse",
+    "withdraw": "Withdraw request",
+    "add": "Link another number",
+    "addBody": "We ask the holder of this number to approve.",
+    "send": "Send request",
+    "demo": "Demo: the holder answers"
+  },
+  "fnf": {
+    "title": "Call friends and family for less",
+    "body": "Choose up to {{n}} numbers. Calls to them cost {{rate}} a minute.",
+    "notEligible": "Your package does not include FnF. Call 121 to ask about other packages.",
+    "number": "FnF number, any operator",
+    "add": "Add number",
+    "remove": "Remove number"
+  },
+  "refer": {
+    "title": "Get {{n}} points for each friend",
+    "body": "Your friend gets the same when they first sign in with your code (sample).",
+    "code": "Your code",
+    "share": "Share my code",
+    "message": "Join MyTeletalk with my code {{code}}",
+    "friends": "Friends who joined"
+  },
+  "subs": {
+    "active": "Active ({{n}})",
+    "more": "You can add",
+    "price": "Price",
+    "renews": "Renews on",
+    "start": "Subscribe",
+    "stop": "Stop",
+    "startTitle": "Start {{name}}?",
+    "startBody": "{{amount}} is taken from your balance now, and again every {{days}} until you stop.",
+    "stopTitle": "Stop {{name}}?",
+    "stopBody": "It stops now and will not renew."
+  },
+  "coupon": {
+    "none": "No coupons yet",
+    "use": "Use coupon {{code}}",
+    "off": "{{amount}} off",
+    "discount": "Coupon",
+    "code": "Code",
+    "min": "For packs from",
+    "until": "Use by",
+    "ready": "Ready to use",
+    "used": "Used",
+    "ended": "Ended",
+    "how": "Turn a coupon on in the invoice when you buy a pack."
+  },
+  "devices": {
+    "body": "Sign out any device you do not recognize, then change your PIN.",
+    "last": "Last used {{time}}",
+    "current": "You are using this one",
+    "signOut": "Sign out this device"
+  }
+}
