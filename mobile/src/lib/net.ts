@@ -16,26 +16,35 @@ import { useSyncExternalStore } from 'react'
  * nothing — the outbox holds it and gives the attempt back.
  */
 
-let online = true
+let connected = true
+/**
+ * The demo's offline switch, held apart from the real connection. NetInfo
+ * reports again whenever the signal changes, and would otherwise undo it.
+ */
+let forcedOffline = false
 const listeners = new Set<() => void>()
 
-function set(next: boolean): void {
-  if (next === online) return
-  online = next
-  for (const fn of listeners) fn()
+function update(change: () => void): void {
+  const before = isOnline()
+  change()
+  if (isOnline() !== before) for (const fn of listeners) fn()
 }
 
 NetInfo.addEventListener((state) => {
-  set(state.isConnected !== false && state.isInternetReachable !== false)
+  update(() => {
+    connected = state.isConnected !== false && state.isInternetReachable !== false
+  })
 })
 
 export function isOnline(): boolean {
-  return online
+  return connected && !forcedOffline
 }
 
 /** For tests and for the dev-only offline switch on the profile screen. */
 export function setOnlineForTesting(value: boolean): void {
-  set(value)
+  update(() => {
+    forcedOffline = !value
+  })
 }
 
 /** Fires on every flip. The outbox uses it to wake when the tower returns. */
