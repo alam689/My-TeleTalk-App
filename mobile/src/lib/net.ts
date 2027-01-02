@@ -1,5 +1,6 @@
 import NetInfo from '@react-native-community/netinfo'
 import { useSyncExternalStore } from 'react'
+import { Platform } from 'react-native'
 
 /**
  * Connectivity, as one fact the whole app reads.
@@ -28,6 +29,16 @@ function update(change: () => void): void {
   const before = isOnline()
   change()
   if (isOnline() !== before) for (const fn of listeners) fn()
+}
+
+/**
+ * On the web NetInfo probes `/`, the root of the domain. A host that serves the
+ * app from a sub-path (EXPO_PUBLIC_BASE_URL) may have nothing there, and the 404
+ * reads as "offline" for good. Probe the app's own address instead.
+ */
+if (Platform.OS === 'web') {
+  const base = (process.env.EXPO_PUBLIC_BASE_URL ?? '').replace(/\/+$/, '')
+  NetInfo.configure({ reachabilityUrl: `${base}/` })
 }
 
 NetInfo.addEventListener((state) => {
